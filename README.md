@@ -2,4 +2,4 @@
 
 ![Totals](usage-totals.svg)
 
-<sub>Billed record through 2026-12-12; refreshed by a local timer. Updated 2026-12-13 10:40Z.</sub>
+<sub>Billed record through 2026-12-13; refreshed by a local timer. Updated 2026-12-14 07:14Z.</sub>
