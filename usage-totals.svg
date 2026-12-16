@@ -2,9 +2,9 @@
 <rect width="640" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
 <text x="24" y="38" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#64748b">AI coding tokens, all time</text>
 <text x="24" y="88" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#0f172a">44.8B</text>
-<text x="24" y="116" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748b">Jan 2026 to 2026-12-14 + recent days</text>
-<polyline points="360.0,118.0 383.3,118.0 406.5,117.8 429.8,116.8 453.1,114.4 476.4,113.8 499.6,116.7 522.9,116.7 546.2,60.6 569.5,58.0 592.7,103.5 616.0,102.4" fill="none" stroke="#4f46e5" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="24" y="116" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748b">Jan 2026 to 2026-12-15 + recent days</text>
+<polyline points="360.0,118.0 383.3,118.0 406.5,117.8 429.8,116.8 453.1,114.4 476.4,113.8 499.6,116.7 522.9,116.7 546.2,60.6 569.5,58.0 592.7,103.5 616.0,102.1" fill="none" stroke="#4f46e5" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="360" y="138" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Jan</text>
 <text x="616" y="138" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">Dec</text>
-<text x="616" y="38" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">updated 2026-12-15 03:26Z</text>
+<text x="616" y="38" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#94a3b8">updated 2026-12-16 07:05Z</text>
 </svg>
